@@ -1,0 +1,9 @@
+/* Styling halaman redirect (root index.html, auth/login.html, auth/register.html) */
+html,
+body.redirect-body {
+  margin: 0;
+  padding: 2rem;
+  font-family: sans-serif;
+  background-color: #faf6f0;
+  color: #2c1a12;
+}

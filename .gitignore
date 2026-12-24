@@ -1,0 +1,17 @@
+# Konfigurasi editor lokal
+.vscode/
+
+# File sementara
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+~$*
+.~lock.*
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini

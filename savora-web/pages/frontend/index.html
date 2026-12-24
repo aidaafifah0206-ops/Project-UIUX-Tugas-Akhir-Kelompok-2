@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="SAVORA - Cita rasa autentik Nusantara. Pesan menu, makan di tempat, atau delivery."
+    />
+    <title>Beranda | SAVORA</title>
+    <link rel="icon" href="../../assets/img/logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../../assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+  </head>
+  <body class="bg-cream">
+    <div id="nav"></div>
+
+    <!-- CAROUSEL (Full width, tanpa margin samping) -->
+    <section class="w-full" aria-label="Promo carousel">
+      <div class="relative overflow-hidden bg-jati text-ivory w-full">
+        <div id="slides" class="flex transition-transform duration-500">
+          <!-- Slide 1 -->
+          <div
+            class="relative overflow-hidden w-full shrink-0 min-h-[420px] md:min-h-[480px] flex items-center"
+          >
+            <img
+              src="../../assets/img/makanan.jpg"
+              alt="Hidangan promo Savora"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 page-container py-12">
+              <p class="text-gold font-semibold">Promo Spesial</p>
+              <h1 class="text-4xl md:text-6xl font-bold mt-2">
+                Diskon 10% untuk 3 item
+              </h1>
+              <p class="mt-3 text-ivory/85 text-lg">
+                Otomatis berlaku saat checkout.
+              </p>
+              <a
+                href="menu.html"
+                class="inline-block mt-6 px-7 py-3 rounded-full bg-gold text-espresso font-semibold hover:bg-ivory transition"
+                >Pesan Sekarang</a
+              >
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="relative overflow-hidden w-full shrink-0 min-h-[420px] md:min-h-[480px] flex items-center"
+          >
+            <img
+              src="../../assets/img/banner .jpg"
+              alt="Bonus air mineral Savora"
+              class="absolute inset-0 w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 page-container py-12">
+              <p class="text-gold font-semibold">Bonus Spesial</p>
+              <h2 class="text-4xl md:text-6xl font-bold mt-2">
+                Gratis 2 Air Mineral
+              </h2>
+              <p class="mt-3 text-ivory/85 text-lg">
+                Untuk pesanan minimal 5 item.
+              </p>
+              <a
+                href="menu.html"
+                class="inline-block mt-6 px-7 py-3 rounded-full bg-gold text-espresso font-semibold hover:bg-ivory transition"
+                >Lihat Menu</a
+              >
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="relative overflow-hidden w-full shrink-0 min-h-[420px] md:min-h-[480px] flex items-center"
+          >
+            <img
+              src="../../assets/img/rempah.jpg"
+              alt="Rempah segar Savora"
+              class="absolute inset-0 w-full h-full object-cover object-[center_20%]"
+            />
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10 page-container py-12">
+              <p class="text-gold font-semibold">SAVORA</p>
+              <h2 class="text-4xl md:text-6xl font-bold mt-2">
+                Cita Rasa Autentik Nusantara
+              </h2>
+              <p class="mt-3 text-ivory/85 text-lg">
+                Every flavor, one destination.
+              </p>
+              <a
+                href="about.html"
+                class="inline-block mt-6 px-7 py-3 rounded-full bg-gold text-espresso font-semibold hover:bg-ivory transition"
+                >Tentang Kami</a
+              >
+            </div>
+          </div>
+        </div>
+        <button
+          id="prev"
+          aria-label="Slide sebelumnya"
+          class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-ivory/20 text-ivory hover:bg-ivory/40 transition"
+        >
+          ‹
+        </button>
+        <button
+          id="next"
+          aria-label="Slide berikutnya"
+          class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-ivory/20 text-ivory hover:bg-ivory/40 transition"
+        >
+          ›
+        </button>
+        <div
+          id="dots"
+          class="absolute bottom-4 left-0 right-0 flex justify-center gap-2"
+        ></div>
+      </div>
+    </section>
+
+    <!-- PROFIL -->
+    <section
+      class="page-container py-12 grid md:grid-cols-2 gap-8 items-center"
+    >
+      <div
+        class="bg-ivory border border-line rounded-2xl p-8 flex flex-col justify-center h-full"
+      >
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">Profil Savora</h2>
+        <ul class="space-y-3 text-muted text-base">
+          <li>✦ Resep turun-temurun dari dapur Nusantara</li>
+          <li>✦ Bahan segar dipilih setiap pagi</li>
+          <li>✦ Pelayanan hangat untuk makan di tempat &amp; antar</li>
+        </ul>
+        <a
+          href="about.html"
+          class="mt-6 text-terra font-semibold underline w-fit"
+          >Kenali lebih dekat dapur kami →</a
+        >
+      </div>
+      <img
+        src="../../assets/img/dapur.jpg"
+        alt="Dapur Savora"
+        class="w-full h-72 md:h-[400px] object-cover object-[center_95%] rounded-2xl border border-line"
+      />
+    </section>
+
+    <!-- PROMOSI PRODUK / LAYANAN -->
+    <section class="page-container pb-12">
+      <div class="text-center mb-8">
+        <p class="text-terra font-semibold">Promosi Produk &amp; Layanan</p>
+        <h2 class="text-3xl md:text-4xl font-bold mt-1">
+          Pilih Cara Menikmati Savora
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article
+          class="bg-ivory border border-line rounded-2xl overflow-hidden flex flex-col"
+        >
+          <img
+            src="../../assets/img/meja.jpg"
+            alt="Meja makan di Savora"
+            loading="lazy"
+            class="h-56 w-full object-cover"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-bold">Makan di Tempat</h3>
+            <p class="text-sm text-muted mt-2">
+              Nikmati suasana restoran bersama keluarga dan teman. Pilih menu,
+              lalu isi nomor meja saat checkout.
+            </p>
+          </div>
+        </article>
+        <article
+          class="bg-ivory border border-line rounded-2xl overflow-hidden flex flex-col"
+        >
+          <img
+            src="../../assets/img/asap.jpg"
+            alt="Sate dibakar di Savora"
+            loading="lazy"
+            class="h-56 w-full object-cover"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-bold">Sate &amp; Bakaran</h3>
+            <p class="text-sm text-muted mt-2">
+              Sate Maranggi, Konro Iga Sapi, dan Ayam Bakar dengan aroma bakaran
+              yang khas.
+            </p>
+          </div>
+        </article>
+        <article
+          class="bg-ivory border border-line rounded-2xl overflow-hidden flex flex-col"
+        >
+          <img
+            src="../../assets/img/rempah.jpg"
+            alt="Rempah Savora"
+            loading="lazy"
+            class="h-56 w-full object-cover"
+          />
+          <div class="p-6">
+            <h3 class="text-xl font-bold">Bumbu Rempah Pilihan</h3>
+            <p class="text-sm text-muted mt-2">
+              Setiap sajian dibuat dengan rempah pilihan dan resep yang
+              diwariskan turun-temurun.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Multimedia: demo aplikasi -->
+      <div class="mt-10 grid md:grid-cols-2 gap-8 items-center">
+        <div
+          class="rounded-3xl overflow-hidden border border-line bg-espresso aspect-video"
+        >
+          <video
+            controls
+            preload="none"
+            poster="../../assets/img/makanan.jpg"
+            class="w-full h-full object-cover"
+          >
+            <source src="../../assets/media/demo-savora.mp4" type="video/mp4" />
+            Browser Anda tidak mendukung pemutaran video.
+          </video>
+        </div>
+        <div>
+          <h3 class="text-2xl md:text-3xl font-bold mb-3">
+            Demo Aplikasi Savora
+          </h3>
+          <p class="text-muted mb-5">
+            Video ini menampilkan alur pemesanan pelanggan mulai dari pilih
+            menu, checkout nomor meja, hingga tracking pesanan, sekaligus fitur
+            panel admin seperti dashboard, kelola menu, pesanan, dan pesan
+            masuk.
+          </p>
+          <a
+            href="menu.html"
+            class="inline-block px-6 py-3 rounded-full bg-jati text-white font-semibold hover:bg-espresso transition"
+            >Pesan Sekarang</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU UNGGULAN -->
+    <section class="page-container pb-12">
+      <div class="flex justify-between items-end mb-6">
+        <h2 class="text-3xl font-bold">Menu Unggulan</h2>
+        <a href="menu.html" class="text-terra font-semibold underline"
+          >Lihat semua menu</a
+        >
+      </div>
+      <div id="featured" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </section>
+
+    <div id="footer"></div>
+    <script src="../../assets/js/data.js"></script>
+    <script src="../../assets/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Menu | SAVORA</title>
+    <link rel="icon" href="../../assets/img/logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../../assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+  </head>
+  <body class="bg-cream">
+    <div id="nav"></div>
+    <section class="page-container py-10">
+      <h1 class="text-4xl font-bold mb-6">Menu Savora</h1>
+      <div
+        class="flex flex-col md:flex-row gap-4 md:items-center justify-between mb-6"
+      >
+        <div class="flex flex-wrap gap-2">
+          <button data-cat="all" onclick="setCat('all')"></button>
+          <button data-cat="makanan" onclick="setCat('makanan')"></button>
+          <button data-cat="minuman" onclick="setCat('minuman')"></button>
+        </div>
+        <input
+          id="q"
+          oninput="renderMenu()"
+          placeholder="Cari menu..."
+          class="border border-line rounded-full px-4 py-2 bg-white w-full md:w-80 focus:outline-none focus:border-gold"
+        />
+      </div>
+      <div
+        id="grid"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 2xl:grid-cols-5 gap-5"
+      ></div>
+    </section>
+    <div id="footer"></div>
+    <script src="../../assets/js/data.js"></script>
+    <script src="../../assets/js/app.js"></script>
+  </body>
+</html>

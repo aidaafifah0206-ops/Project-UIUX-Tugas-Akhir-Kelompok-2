@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Data Pesanan | Admin SAVORA</title>
+    <link rel="icon" href="../../assets/img/logo.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- AdminLTE 3 (berbasis Bootstrap 4) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css"
+    />
+    <link rel="stylesheet" href="../../assets/css/admin.css" />
+  </head>
+  <body class="hold-transition sidebar-mini layout-fixed">
+    <div class="wrapper">
+      <!-- Navbar -->
+      <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" data-widget="pushmenu" href="#" role="button"
+              ><i class="fas fa-bars"></i
+            ></a>
+          </li>
+          <li class="nav-item d-none d-sm-inline-block">
+            <span class="nav-link"
+              >Home / <b id="crumb" class="text-dark">Data Pesanan</b></span
+            >
+          </li>
+        </ul>
+        <ul class="navbar-nav ml-auto align-items-center">
+          <li class="nav-item mr-2">
+            <a
+              href="../frontend/index.html"
+              class="btn btn-sm btn-outline-primary rounded-pill"
+              ><i class="fas fa-globe"></i>
+              <span class="d-none d-sm-inline">Lihat Website Utama</span></a
+            >
+          </li>
+          <li class="nav-item">
+            <button
+              type="button"
+              data-admin-logout
+              class="btn btn-sm btn-primary rounded-pill"
+            >
+              <i class="fas fa-sign-out-alt"></i>
+              <span class="d-none d-sm-inline">Keluar</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Sidebar -->
+      <aside class="main-sidebar elevation-4">
+        <a href="index.html" class="brand-link">
+          <img
+            src="../../assets/img/logo.png"
+            alt="SAVORA"
+            class="brand-image img-circle elevation-2 brand-logo-img"
+          />
+          <span class="brand-text">SAVORA</span>
+        </a>
+        <div class="sidebar">
+          <nav class="mt-3">
+            <ul class="nav nav-pills nav-sidebar flex-column" role="menu">
+              <li class="nav-item">
+                <a href="index.html" class="nav-link"
+                  ><i class="nav-icon fas fa-tachometer-alt"></i>
+                  <p>Dashboard</p></a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="menu.html" class="nav-link"
+                  ><i class="nav-icon fas fa-utensils"></i>
+                  <p>Data Menu</p></a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="orders.html" class="nav-link active"
+                  ><i class="nav-icon fas fa-receipt"></i>
+                  <p>Data Pesanan</p></a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="messages.html" class="nav-link"
+                  ><i class="nav-icon fas fa-envelope"></i>
+                  <p>Pesan &amp; Pelanggan</p></a
+                >
+              </li>
+              <li class="nav-header mt-3">LAINNYA</li>
+              <li class="nav-item">
+                <a href="../frontend/index.html" class="nav-link"
+                  ><i class="nav-icon fas fa-arrow-left"></i>
+                  <p>Lihat Website Utama</p></a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" data-admin-logout class="nav-link"
+                  ><i class="nav-icon fas fa-sign-out-alt"></i>
+                  <p>Keluar / Logout</p></a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Content -->
+      <div class="content-wrapper">
+        <div class="content-header">
+          <div class="container-fluid">
+            <div class="row mb-2 align-items-center">
+              <div class="col-sm-6">
+                <h1 id="ttl" class="m-0">Kelola Data Pesanan</h1>
+              </div>
+              <div class="col-sm-6">
+                <ol class="breadcrumb float-sm-right">
+                  <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                  <li class="breadcrumb-item active" id="crumb2">Data Pesanan</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="content">
+          <div class="container-fluid">
+            <section id="t-orders"></section>
+          </div>
+        </section>
+      </div>
+
+      <footer class="main-footer">
+        <strong>&copy; 2026 SAVORA.</strong> Panel Admin.
+        <div class="float-right d-none d-sm-inline">
+          Bootstrap 4 &middot; AdminLTE 3
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+    <script src="../../assets/js/data.js"></script>
+    <script src="../../assets/js/app.js"></script>
+    <script src="../../assets/js/admin/common.js"></script>
+    <script src="../../assets/js/admin/orders.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #2c1a12;
+  background-color: #faf6f0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > #footer {
+  margin-top: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+
+.hide {
+  display: none !important;
+}
+
+/* Consistent full-width fluid container without giant outer margins */
+.page-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding-left: clamp(1rem, 3vw, 2.5rem);
+  padding-right: clamp(1rem, 3vw, 2.5rem);
+}

@@ -1,0 +1,250 @@
+/* Override warna & layout Panel Admin SAVORA (AdminLTE 3 + Bootstrap 4) */
+:root {
+  --jati: #3e2723;
+  --espresso: #2c1a12;
+  --gold: #c89d54;
+  --cream: #faf6f0;
+  --terra: #9c5a3c;
+  --sand: #f2eae1;
+  --line: #e6d9cc;
+  --muted: #6b5b53;
+  --ivory: #fffdf9;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--espresso);
+}
+
+h1,
+h2,
+h3,
+.brand-text {
+  font-family: "Playfair Display", serif;
+}
+
+.content-wrapper,
+body {
+  background: var(--cream) !important;
+}
+
+.main-header.navbar {
+  background: var(--ivory) !important;
+  border-bottom: 1px solid var(--line);
+}
+
+.main-header .nav-link,
+.main-header .breadcrumb-item {
+  color: var(--muted) !important;
+}
+
+.main-sidebar {
+  background: var(--jati) !important;
+}
+
+.brand-link {
+  border-bottom: 1px solid rgba(255, 253, 249, 0.15) !important;
+  color: var(--ivory) !important;
+}
+
+.brand-link .brand-text {
+  color: var(--ivory);
+  font-weight: 700;
+}
+
+.brand-logo-img {
+  background: var(--ivory);
+  opacity: 1;
+}
+
+.nav-sidebar .nav-link {
+  color: rgba(255, 253, 249, 0.8);
+  border-radius: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.nav-sidebar .nav-link:hover {
+  background: var(--espresso);
+  color: #fff;
+}
+
+.nav-sidebar .nav-link.active {
+  background: var(--gold) !important;
+  color: var(--espresso) !important;
+  font-weight: 600;
+}
+
+.bg-info {
+  background-color: var(--jati) !important;
+}
+
+.bg-success {
+  background-color: var(--terra) !important;
+}
+
+.bg-warning {
+  background-color: var(--gold) !important;
+  color: var(--espresso) !important;
+}
+
+.bg-danger {
+  background-color: var(--espresso) !important;
+}
+
+.bg-terra {
+  background-color: var(--terra) !important;
+}
+
+.text-terra {
+  color: var(--terra) !important;
+}
+
+.btn-primary {
+  background: var(--jati);
+  border-color: var(--jati);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--espresso);
+  border-color: var(--espresso);
+}
+
+.btn-outline-primary {
+  color: var(--jati);
+  border-color: var(--jati);
+}
+
+.btn-outline-primary:hover {
+  background: var(--jati);
+  border-color: var(--jati);
+  color: #fff;
+}
+
+.btn-group .ofb.active,
+.btn-group .ofb.active:focus {
+  background: var(--jati) !important;
+  border-color: var(--jati) !important;
+  color: #fff !important;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  box-shadow: none;
+  background: var(--ivory);
+}
+
+.card-primary.card-outline {
+  border-top: 3px solid var(--jati);
+}
+
+.card-header {
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+}
+
+.card-footer {
+  background: transparent;
+  border-top: 1px solid var(--line);
+}
+
+.small-box {
+  border-radius: 1rem;
+}
+
+.table thead th {
+  color: var(--muted);
+  font-weight: 600;
+  border-top: 0;
+  font-size: 0.8rem;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.form-control:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.15rem rgba(200, 157, 84, 0.25);
+}
+
+.img-th {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+
+.badge-paid {
+  background: var(--sand);
+  color: var(--jati);
+}
+
+.badge-pending {
+  background: rgba(200, 157, 84, 0.25);
+  color: var(--espresso);
+}
+
+.badge-new {
+  background: var(--jati);
+  color: #fff;
+}
+
+.row-unread {
+  background: rgba(200, 157, 84, 0.12);
+}
+
+.main-footer {
+  background: var(--ivory);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.hide {
+  display: none !important;
+}
+
+.breadcrumb a {
+  color: var(--terra);
+}
+
+.nav-sidebar .nav-header {
+  color: rgba(255, 253, 249, 0.55);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+/* Utility pengganti inline style pada komponen halaman admin */
+.menu-preview-box {
+  height: 110px;
+  overflow: hidden;
+}
+
+.menu-preview-img {
+  object-fit: cover;
+}
+
+.order-qty-input {
+  max-width: 80px;
+}
+
+.order-search-input {
+  width: 220px;
+}
+
+.order-step-select {
+  min-width: 190px;
+}
+
+.msg-search-input {
+  width: 240px;
+}
