@@ -46,8 +46,8 @@
         </p>
         <p class="text-muted mb-8">
           Kami percaya makan bersama adalah cara terbaik merayakan keberagaman.
-          Itulah mengapa setiap sajian kami siapkan dengan bahan segar dan
-          porsi yang pas untuk dinikmati bersama keluarga maupun teman.
+          Itulah mengapa setiap sajian kami siapkan dengan bahan segar dan porsi
+          yang pas untuk dinikmati bersama keluarga maupun teman.
         </p>
 
         <div class="grid grid-cols-3 gap-4">
@@ -136,7 +136,10 @@
     </section>
 
     <!-- Contact & Form -->
-    <section id="contact" class="w-full bg-[#F2EAE1] border-t border-[#E6D9CC] py-14">
+    <section
+      id="contact"
+      class="w-full bg-[#F2EAE1] border-t border-[#E6D9CC] py-14"
+    >
       <div class="page-container grid md:grid-cols-2 gap-8">
         <div class="space-y-4">
           <h2 class="text-3xl font-bold">Contact</h2>
@@ -162,7 +165,7 @@
           id="cf"
           class="bg-ivory border border-line rounded-2xl p-6 space-y-3"
         >
-          <h3 class="font-bold text-xl">Kritik, Saran &amp; Reservasi</h3>
+          <h3 class="font-bold text-xl">Kritik &amp; Saran</h3>
           <input
             id="c-name"
             required
@@ -176,13 +179,7 @@
             placeholder="Email"
             class="w-full border border-line rounded-lg p-2.5 bg-white focus:outline-none focus:border-gold"
           />
-          <select
-            id="c-kind"
-            class="w-full border border-line rounded-lg p-2.5 bg-white focus:outline-none focus:border-gold"
-          >
-            <option>Kritik &amp; Saran</option>
-            <option>Reservasi</option>
-          </select>
+          <input id="c-kind" type="hidden" value="Kritik &amp; Saran" />
           <textarea
             id="c-msg"
             required

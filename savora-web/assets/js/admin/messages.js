@@ -15,7 +15,7 @@ function renderMsgsTab() {
             </div>
             <div class="form-group">
               <label>Jenis</label>
-              <select id="n-kind" class="form-control"><option>Kritik &amp; Saran</option><option>Reservasi</option></select>
+              <select id="n-kind" class="form-control"><option>Kritik &amp; Saran</option></select>
             </div>
             <div class="form-group"><label>Isi Pesan</label><textarea id="n-text" rows="2" class="form-control"></textarea></div>
           </div>
@@ -98,7 +98,9 @@ function saveNote() {
   put(
     "savora_messages",
     msgs().map((m) =>
-      m.id === id ? { ...m, note: $("#reply-note").value.trim(), read: true } : m,
+      m.id === id
+        ? { ...m, note: $("#reply-note").value.trim(), read: true }
+        : m,
     ),
   );
   clearNote();
