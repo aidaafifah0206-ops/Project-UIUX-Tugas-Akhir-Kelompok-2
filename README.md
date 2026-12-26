@@ -1,17 +1,15 @@
-# SAVORA — Every Flavor, One Destination
-
-Website pemesanan makanan dan minuman khas Nusantara, lengkap dengan panel admin sederhana. Proyek ini adalah prototipe frontend murni (HTML, CSS, dan JavaScript vanilla).
+# SAVORA - Every Flavor, One Destination
 
 ## Fitur
 
-**Halaman pelanggan (`pages/frontend/`)**
-- **Beranda**: banner, carousel, dan daftar menu unggulan.
-- **Menu**: pencarian serta filter kategori makanan dan minuman.
+### Halaman Pelanggan (`pages/frontend/`)
+
 - **Keranjang & Checkout**: pilihan dine-in atau delivery, serta metode pembayaran tunai, transfer bank, atau QRIS.
 - **Lacak Pesanan**: pelacakan status dengan kode pesanan.
 - **About & Contact**: profil restoran dan form kritik, saran, atau reservasi.
 
-**Panel admin (`pages/admin/`)**
+### Panel Admin (`pages/admin/`)
+
 - **Dashboard**: ringkasan pendapatan, jumlah pesanan, pesan belum dibaca, dan menu terlaris.
 - **Kelola Menu**: tambah, ubah, hapus, dan cari menu.
 - **Kelola Pesanan**: perbarui status pesanan dan pembayaran.
@@ -19,46 +17,45 @@ Website pemesanan makanan dan minuman khas Nusantara, lengkap dengan panel admin
 
 ## Struktur Folder
 
-```
-web_savora_revisi/
+```text
+Project-UIUX-Tugas-Akhir-Kelompok-2/
 ├── .gitignore
 ├── README.md
 ├── .vscode/
 │   └── settings.json
 └── savora-web/
-    ├── index.html                  # Redirect ke halaman beranda
+    ├── index.html          # Redirect ke halaman beranda
     ├── assets/
-    │   ├── css/                    # style.css, admin.css, redirect.css
-    │   ├── img/                    # Foto menu, banner, dan logo
+    │   ├── css/            # style.css, admin.css, redirect.css
+    │   ├── img/            # Foto menu, banner, logo, dan video demo (pesan_savora.mp4)
     │   └── js/
-    │       ├── data.js             # Data menu awal dan konstanta STEPS
-    │       ├── app.js              # Logika utama halaman pelanggan
-    │       ├── redirect.js         # Pengalihan otomatis
-    │       ├── tailwind-config.js  # Konfigurasi warna Tailwind
-    │       └── admin/              # Logika panel admin
+    │       ├── data.js     # Data menu awal dan konstanta STEPS
+    │       ├── app.js      # Logika utama halaman pelanggan
+    │       ├── redirect.js # Pengalihan otomatis
+    │       ├── tailwind-config.js # Konfigurasi warna Tailwind
+    │       └── admin/      # Logika panel admin
     └── pages/
-        ├── frontend/               # index, menu, about, tracking
-        ├── admin/                  # index, menu, orders, messages
-        └── auth/                   # login, register (redirect)
-```
+        ├── frontend/       # index, menu, about, tracking
+        ├── admin/          # index, menu, orders, messages
+        └── auth/           # login, register (redirect)
 
 ## Cara Menjalankan
 
-1. Buka folder `web_savora_revisi` di VS Code.
+1. Buka folder `savora-web` di VS Code.
 2. Instal ekstensi **Live Server**.
-3. Klik kanan `savora-web/index.html`, lalu pilih **Open with Live Server**. Konfigurasi port ada di `.vscode/settings.json` (port `5502`).
+3. Klik kanan `savora-web/index.html`, lalu pilih **Open with Live Server**. Konfigurasi port ada di `.vscode/settings.json` (port 5503).
 4. Koneksi internet diperlukan untuk memuat Tailwind CSS, jQuery, Bootstrap, dan AdminLTE dari CDN.
 
 ## Akun Demo
 
-| Peran | Username | Password |
-| ----- | -------- | -------- |
-| Admin | `admin` | `admin123` |
-| User | Daftar lewat form Register, atau gunakan tombol **Demo User** | — |
+| Peran | Username                                                      | Password   |
+| :---- | :------------------------------------------------------------ | :--------- |
+| Admin | `admin`                                                       | `admin123` |
+| User  | Daftar lewat form Register, atau gunakan tombol **Demo User** | -          |
 
 ## Catatan Penting: Simulasi Frontend Tanpa Server
 
-Proyek ini **tidak memiliki backend maupun database**. Seluruh data disimpan di `localStorage` browser.
+Proyek ini tidak memiliki backend maupun database. Seluruh data disimpan di `localStorage` browser.
 
 - **Login, register, dan hak akses admin hanya simulasi.** Tidak ada verifikasi di server. Siapa pun dapat memanipulasi `localStorage` untuk menjadi admin.
 - **Password disimpan dalam teks biasa** di `localStorage`. Jangan gunakan password akun asli di perangkat yang tidak Anda percaya.

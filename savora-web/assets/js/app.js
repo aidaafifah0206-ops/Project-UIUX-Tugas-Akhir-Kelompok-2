@@ -258,7 +258,7 @@ function renderNav() {
     ? esc(u.name || u.username || (u.email || "").split("@")[0])
     : "";
   el.innerHTML = `<header class="sticky top-0 z-40 w-full bg-jati text-ivory shadow-md"><div class="page-container py-2.5 flex flex-wrap items-center justify-between gap-2">
-  <a href="${ROUTES.home}" class="flex items-center gap-2 shrink-0"><img src="${B}assets/img/logo.png" alt="SAVORA" class="h-9 w-9 object-contain bg-ivory rounded-full p-0.5" onerror="this.style.display='none'"><span class="font-serif text-xl font-bold">SAVORA</span></a>
+  <a href="${ROUTES.home}" class="flex items-center gap-2 shrink-0"><img src="${B}assets/img/Logo.png" alt="SAVORA" class="h-9 w-9 object-contain bg-ivory rounded-full p-0.5" onerror="this.style.display='none'"><span class="font-serif text-xl font-bold">SAVORA</span></a>
   <nav class="flex flex-wrap gap-1">${LINKS.map(([h, t, k]) => `<a href="${h}" class="px-3 py-1.5 rounded-full text-sm whitespace-nowrap transition ${link(a === k)}">${t}</a>`).join("")}</nav>
   <div class="flex flex-wrap items-center gap-2 text-sm shrink-0">
     <a href="${ROUTES.track}" class="px-3 py-1.5 rounded-full whitespace-nowrap transition ${link(a === "track")}">Lacak Pesanan</a>
@@ -278,7 +278,7 @@ function renderFooter() {
   if (!el) return;
   el.innerHTML = `<footer class="w-full bg-jati text-ivory mt-14"><div class="page-container py-10 grid sm:grid-cols-2 md:grid-cols-4 gap-8 text-sm">
     <div>
-      <div class="flex items-center gap-2 mb-2"><img src="${B}assets/img/logo.png" alt="SAVORA" class="h-10 w-10 bg-ivory rounded-full p-1" onerror="this.style.display='none'"><span class="font-serif text-xl font-bold">SAVORA</span></div>
+      <div class="flex items-center gap-2 mb-2"><img src="${B}assets/img/Logo.png" alt="SAVORA" class="h-10 w-10 bg-ivory rounded-full p-1" onerror="this.style.display='none'"><span class="font-serif text-xl font-bold">SAVORA</span></div>
       <p class="text-ivory/70">Every Flavor, One Destination.</p>
     </div>
     <div>

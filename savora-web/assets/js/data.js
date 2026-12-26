@@ -41,7 +41,7 @@ const DEFAULT_MENU = [
     cat: "makanan",
     price: 40000,
     desc: "Ayam bakar bumbu kecap dengan sambal terasi.",
-    img: "assets/img/Ayam bakar.jpg",
+    img: "assets/img/Ayam Bakar.jpg",
   },
   {
     id: 6,
