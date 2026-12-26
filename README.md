@@ -38,7 +38,7 @@ Project-UIUX-Tugas-Akhir-Kelompok-2/
         ├── frontend/       # index, menu, about, tracking
         ├── admin/          # index, menu, orders, messages
         └── auth/           # login, register (redirect)
-
+```
 ## Cara Menjalankan
 
 1. Buka folder `savora-web` di VS Code.
