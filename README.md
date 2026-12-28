@@ -69,3 +69,10 @@ Untuk penggunaan produksi, diperlukan backend dengan autentikasi yang aman (misa
 - HTML5, CSS3, JavaScript (vanilla)
 - Tailwind CSS (CDN)
 - Bootstrap 4 dan AdminLTE 3 untuk panel admin (CDN)
+
+## Live Demo & Video Demonstrasi
+
+- **Website (Vercel):** [https://project-uiux-tugas-akhir-kelompok-2.vercel.app](https://project-uiux-tugas-akhir-kelompok-2.vercel.app)
+- **Video Demo Lengkap (`demo_savora.mp4`):** [Tonton Video di Google Drive](https://drive.google.com/drive/folders/1Who-ENKEaTTDrVgddmdH6i1q0bmkCNMb?usp=drive_link)
+
+> Video demo menampilkan alur lengkap penggunaan website **SAVORA**, mulai dari eksplorasi beranda, login/register, pemilihan menu, checkout (Dine-in & Delivery), pembayaran, pelacakan pesanan, halaman About & Contact, hingga pengelolaan data di Panel Admin.
