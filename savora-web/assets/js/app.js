@@ -343,11 +343,7 @@ function ensureModals() {
           <input id="l-pass" type="password" placeholder="Password" autocomplete="current-password" class="${INP}">
           <label class="text-sm flex items-center gap-2 cursor-pointer"><input type="checkbox" class="accent-jati"> Ingat saya</label>
           <button type="submit" class="w-full py-2.5 rounded-full bg-jati text-white font-semibold hover:bg-espresso transition">Masuk</button>
-          <div class="grid grid-cols-2 gap-2">
-            <button type="button" onclick="doLogin('user')" class="py-2 rounded-full border border-jati text-sm hover:bg-sand transition">Demo User</button>
-            <button type="button" onclick="doLogin('admin')" class="py-2 rounded-full border border-jati text-sm hover:bg-sand transition">Demo Admin</button>
-          </div>
-          <p class="text-xs text-muted text-center">Admin: admin / admin123</p>
+          <button type="button" onclick="doLogin('user')" class="w-full py-2 rounded-full border border-jati text-sm hover:bg-sand transition">Demo User</button>
           <p id="l-err" class="text-terra text-sm hide"></p>
           <p id="l-ok" class="text-green-700 text-sm hide"></p>
         </form>
